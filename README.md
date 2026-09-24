@@ -131,8 +131,10 @@ disassembler just for fun , but jokes aside thie repo really did help me get bet
 * recorded hours of work : lost count after the 62th hour ..
 * monsters/redbulls digested : 36 cans .
 * current flaws : i have substracted several subbuckets , especially in the loads buckets , because god forbid i sit there for another * * month designing more subbuckets , i am not making a production level disassembler.
-*frontend : helped by a web-dev friend (mostly he used generative ai ), i aint a front-end developer to spend weeks on the ui 
+*frontend : helped by a web-dev friend , i aint a front-end developer to spend weeks on the ui 
 *total sub-buckets: 38 , price: my soul ..
+
+
 * this repo is a learning project , not a serious project , further updates and commits will contribute into upgrading it into a more production ready state
 *NOTE : all of the subbuckets are made by me , the only sub-bucket i used capstone for was in the data_processing_immediate section , it was an isolated and very long sub-bucket so it wasnt worth the time and effort.
 
