@@ -5,28 +5,28 @@ const themeButton = document.querySelector(".theme-toggle");
 const themeText = document.querySelector(".theme-text");
 const themeMeta = document.querySelector('meta[name="theme-color"]');
 
-let initialTheme = "daylight";
+let initialTheme = "ultraviolet";
 try {
-  initialTheme = localStorage.getItem("bytecarve-theme") || "daylight";
+  initialTheme = localStorage.getItem("bytecarve-theme-v2") || "ultraviolet";
 } catch {
   // Keep the default theme when browser storage is unavailable.
 }
 
 function setTheme(theme) {
   root.dataset.theme = theme;
-  const midnight = theme === "midnight";
-  themeButton?.setAttribute("aria-pressed", String(midnight));
-  themeButton?.setAttribute("aria-label", midnight ? "Switch to daylight theme" : "Switch to midnight theme");
-  if (themeText) themeText.textContent = midnight ? "Daylight" : "Midnight";
-  if (themeMeta) themeMeta.content = midnight ? "#111a21" : "#edf2f5";
+  const voltage = theme === "voltage";
+  themeButton?.setAttribute("aria-pressed", String(voltage));
+  themeButton?.setAttribute("aria-label", voltage ? "Switch to ultraviolet theme" : "Switch to voltage theme");
+  if (themeText) themeText.textContent = voltage ? "Ultraviolet" : "Voltage mode";
+  if (themeMeta) themeMeta.content = voltage ? "#e4f957" : "#211431";
 }
 
-setTheme(initialTheme === "midnight" ? "midnight" : "daylight");
+setTheme(initialTheme === "voltage" ? "voltage" : "ultraviolet");
 themeButton?.addEventListener("click", () => {
-  const nextTheme = root.dataset.theme === "daylight" ? "midnight" : "daylight";
+  const nextTheme = root.dataset.theme === "ultraviolet" ? "voltage" : "ultraviolet";
   setTheme(nextTheme);
   try {
-    localStorage.setItem("bytecarve-theme", nextTheme);
+    localStorage.setItem("bytecarve-theme-v2", nextTheme);
   } catch {
     // Theme selection still applies until this page is closed.
   }
