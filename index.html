@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en" data-theme="daylight">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#edf2f5" />
+    <meta name="description" content="ByteCarve is a desktop utility for recovering embedded PNG, JPG, and BMP images from raw binary files, with reports and local run history." />
+    <meta property="og:title" content="ByteCarve — find the files inside the file" />
+    <meta property="og:description" content="Scan raw binary data for image signatures, recover supported media, and review each carving run." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/bytecarve-mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <title>ByteCarve — find the files inside the file</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="ByteCarve home"><span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M8 8h24v24H8z"/><path d="M13 14h8M13 20h14M13 26h7"/><path d="m26 10 4 4-4 4"/></svg></span><span>BYTE<span>CARVE</span><small>FIELD TOOLS / 01</small></span></a>
+      <nav class="nav" aria-label="Main navigation"><a href="#workflow">Workflow</a><a href="#capabilities">Capabilities</a><a href="#download">Get the app</a><a href="#contact">Contact</a></nav>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to midnight theme"><span class="theme-glyph" aria-hidden="true">◑</span><span class="theme-text">Midnight</span></button>
+    </header>
+    <main id="top">
+      <section class="hero wrap">
+        <div class="hero-content">
+          <div class="kicker"><span class="kicker-rule"></span> BINARY FILE RECOVERY TOOL</div>
+          <h1>Find the files<br />inside <em>the file.</em></h1>
+          <p class="hero-lede">ByteCarve scans raw binary data for embedded image signatures, extracts supported files, and gives each run a clear report you can revisit.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#workflow">How it works <span>↘</span></a><a class="button button-secondary" href="https://github.com/mohamed-adhd/ByteCarve" target="_blank" rel="noreferrer">Explore source <span>↗</span></a></div>
+          <div class="hero-caption"><span>DESKTOP UTILITY</span><i></i><span>LOCAL FILES · SIGNATURE-BASED</span></div>
+        </div>
+        <div class="hero-visual" aria-label="Illustrated ByteCarve scan interface">
+          <div class="visual-grid"></div><div class="visual-cross cross-a">+</div><div class="visual-cross cross-b">+</div>
+          <article class="scan-window">
+            <div class="window-bar"><span class="window-title"><i></i> BYTECARVE / SCAN VIEW</span><span class="window-actions">— &nbsp;□ &nbsp;×</span></div>
+            <div class="scan-body">
+              <div class="scan-heading"><div><small>SOURCE FILE</small><strong>archive_fragment.bin</strong></div><span class="scan-chip">RAW INPUT</span></div>
+              <div class="hex-view" aria-label="Example of a binary signature view"><div class="hex-labels"><span>OFFSET</span><span>HEX BYTES</span><span>READABLE</span></div><div class="hex-row"><span>0000 01A0</span><code>00 18 <b>89 50 4E 47 0D 0A 1A 0A</b> 00</code><span>...PNG....</span></div><div class="hex-row"><span>0000 01B0</span><code>00 00 00 0D 49 48 44 52 00 00 04 00</code><span>....IHDR....</span></div><div class="hex-row"><span>0000 01C0</span><code>08 06 00 00 00 <i>8D 6F 26 E5</i> 00 00 00</code><span>......o&amp;...</span></div><div class="hex-row muted-row"><span>0000 01D0</span><code>49 44 41 54 78 9C 95 56 4B 6E C3 30</code><span>IDATx..VKn.0</span></div><div class="hex-row muted-row"><span>0000 01E0</span><code>10 7D 80 26 45 02 19 8A 6B 5B 12 5D</code><span>.}.&amp;E...k[.]</span></div></div>
+              <div class="detection-row"><span class="detected-mark">✓</span><div><strong>PNG signature recognized</strong><small>Image structure scan · IEND boundary</small></div><span class="found-label">MATCH</span></div>
+              <div class="scan-footer"><span>PREVIEW UI · SAMPLE BYTES</span><span>LOCAL PROCESSING</span></div>
+            </div>
+          </article>
+          <div class="format-float"><span class="format-kicker">SUPPORTED MEDIA</span><div><b>PNG</b><b>JPG</b><b>BMP</b></div></div>
+          <div class="scan-stamp"><span>01</span><small>SCAN<br />RECOVER<br />REVIEW</small></div>
+        </div>
+      </section>
+
+      <section class="facts wrap" aria-label="ByteCarve at a glance"><div class="facts-title"><small>AT A GLANCE</small><strong>Practical recovery.<br />Visible process.</strong></div><div class="fact"><strong>03</strong><span>image formats<br />supported</span></div><div class="fact"><strong>02</strong><span>workflow modes<br />in the app</span></div><div class="fact"><strong>SQLite</strong><span>local run<br />history</span></div><div class="fact"><strong>.NET 10</strong><span>Avalonia<br />desktop client</span></div></section>
+
+      <section id="workflow" class="workflow wrap reveal">
+        <div class="section-label"><span>01 — THE WORKFLOW</span><i></i><span>FROM SOURCE TO RECOVERED MEDIA</span></div>
+        <div class="section-head"><h2>A clear route through<br /><em>binary data.</em></h2><p>Choose a source, set where results should go, then let the carving engine search known signatures and format boundaries.</p></div>
+        <div class="workflow-track"><article><span class="step">01</span><div class="step-icon">↥</div><h3>Select a source</h3><p>Choose a raw file or data image from local storage.</p><small>INPUT / SOURCE FILE</small></article><article><span class="step">02</span><div class="step-icon">⌑</div><h3>Set the carve mode</h3><p>Select media recovery or the experimental disassembly path.</p><small>CONFIGURE / MODE</small></article><article><span class="step">03</span><div class="step-icon">⌕</div><h3>Scan signatures</h3><p>Search for supported image headers and their structural endings.</p><small>ENGINE / PNG · JPG · BMP</small></article><article><span class="step">04</span><div class="step-icon">↧</div><h3>Review the result</h3><p>See recovered file count, run details, output location, and saved history.</p><small>OUTPUT / REPORT</small></article></div>
+      </section>
+
+      <section id="capabilities" class="capabilities wrap reveal">
+        <div class="section-label"><span>02 — WHAT IT DOES WELL</span><i></i><span>SMALL UTILITY · REAL WORKFLOW</span></div>
+        <div class="cap-layout"><div class="cap-intro"><h2>Recovery that<br /><em>shows its work.</em></h2><p>ByteCarve makes the steps around a low-level scan usable: pick the input, choose a destination, track progress, and retain a report for the next time.</p><div class="format-stamps"><span>.PNG</span><span>.JPG</span><span>.BMP</span></div></div><div class="cap-list"><article><span>01</span><div><h3>Signature-led recovery</h3><p>Finds PNG, JPG, and BMP data embedded in a larger binary stream.</p></div><b>↗</b></article><article><span>02</span><div><h3>Format-aware boundaries</h3><p>Uses PNG chunk endings, JPEG scan markers, and BMP size fields to define extracted content.</p></div><b>↗</b></article><article><span>03</span><div><h3>A real desktop flow</h3><p>File selection, mode setup, output folder, progress view, and a readable result screen.</p></div><b>↗</b></article><article><span>04</span><div><h3>History stays on device</h3><p>SQLite records previous runs so reports and output details are easy to revisit.</p></div><b>↗</b></article><article><span>05</span><div><h3>Low-level learning lab</h3><p>Additional instruction-group services explore AArch64 disassembly. This area remains experimental.</p></div><b>↗</b></article></div></div>
+      </section>
+
+      <section class="use-note wrap reveal"><div class="note-index">A NOTE ON RECOVERY</div><div><h2>Useful signals.<br /><em>No magic promises.</em></h2><p>Signature-based carving can recover supported media when enough structure remains in the source. It may miss fragmented, encrypted, overwritten, or unsupported content. Keep the original source unchanged and save recovered output to a separate location.</p></div><span class="note-symbol">BC<br />/01</span></section>
+
+      <section id="download" class="download wrap reveal">
+        <div class="section-label"><span>03 — GET BYTECARVE</span><i></i><span>DESKTOP APP</span></div>
+        <div class="download-card"><div class="download-copy"><span class="download-kicker">BUILT FOR YOUR LOCAL WORKSTATION</span><h2>Ready when<br />you need a closer look.</h2><p>ByteCarve is an Avalonia desktop application. Installer packages have not been published yet; you can browse the source or check GitHub Releases for future builds.</p><div class="download-actions"><a class="button button-primary" href="https://github.com/mohamed-adhd/ByteCarve/releases" target="_blank" rel="noreferrer">Check releases <span>↗</span></a><a class="button button-secondary" href="https://github.com/mohamed-adhd/ByteCarve" target="_blank" rel="noreferrer">View source <span>↗</span></a></div></div><aside class="build-panel"><div class="panel-top"><span>RELEASE REGISTER</span><span class="not-live">NO BUILD YET</span></div><div class="build-number">00</div><div class="build-caption">published installers</div><div class="panel-rule"></div><div class="platform"><span class="os-mark">▣</span><div><b>Windows</b><small>Installer not published</small></div><span>—</span></div><div class="platform"><span class="os-mark">⌘</span><div><b>macOS</b><small>Build not published</small></div><span>—</span></div><div class="platform"><span class="os-mark">◈</span><div><b>Linux</b><small>Build not published</small></div><span>—</span></div><div class="panel-foot">Run locally with .NET 10 from the repository instructions.</div></aside></div>
+      </section>
+
+      <section id="contact" class="contact wrap reveal"><div class="section-label"><span>04 — CONTACT</span><i></i><span>BUILT BY MOHAMED AMDOUNI</span></div><div class="contact-head"><h2>For questions, ideas,<br /><em>or a low-level rabbit hole.</em></h2><a class="button button-secondary email" href="mailto:midouamdouni4@gmail.com">Email Mohamed <span>↗</span></a></div><div class="socials" aria-label="Contact and social links">
+        <a href="https://www.linkedin.com/in/mohamed--amdouni/" target="_blank" rel="noreferrer" aria-label="LinkedIn profile: Mohamed Amdouni"><span class="social-icon"><svg viewBox="0 0 24 24"><path d="M5.2 8.7H2.1V22h3.1V8.7ZM3.7 2a1.8 1.8 0 1 0 0 3.7 1.8 1.8 0 0 0 0-3.7ZM22 14.4c0-4-2.1-5.9-4.9-5.9a4.2 4.2 0 0 0-3.8 2v-1.8h-3V22h3.1v-6.6c0-1.7.3-3.4 2.5-3.4s2.2 2 2.2 3.5V22H22v-7.6Z"/></svg></span><span><b>LinkedIn</b><small>mohamed--amdouni</small></span><i>↗</i></a>
+        <button type="button" class="copy-discord" data-copy="mohamed-adhd" aria-label="Copy Discord username mohamed-adhd"><span class="social-icon"><svg viewBox="0 0 24 24"><path d="M19.7 5.1A18.5 18.5 0 0 0 15.1 3.7l-.6 1.2a17 17 0 0 0-5 0l-.6-1.2a18.4 18.4 0 0 0-4.6 1.4C1.4 9.5.6 13.8 1 18a18.6 18.6 0 0 0 5.7 2.9l1.2-1.9-1.9-.9.5-.4a13.2 13.2 0 0 0 11 0l.5.4-1.9.9 1.2 1.9A18.6 18.6 0 0 0 23 18c.5-4.9-.8-9.1-3.3-12.9ZM8.8 15.1c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.4 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg></span><span><b>Discord</b><small>mohamed-adhd · click to copy</small></span><i>⧉</i></button>
+        <a href="https://www.instagram.com/mohamed.dlc/" target="_blank" rel="noreferrer" aria-label="Instagram profile: mohamed.dlc"><span class="social-icon"><svg viewBox="0 0 24 24"><path d="M7.2 2h9.6A5.2 5.2 0 0 1 22 7.2v9.6a5.2 5.2 0 0 1-5.2 5.2H7.2A5.2 5.2 0 0 1 2 16.8V7.2A5.2 5.2 0 0 1 7.2 2Zm0 2A3.2 3.2 0 0 0 4 7.2v9.6A3.2 3.2 0 0 0 7.2 20h9.6a3.2 3.2 0 0 0 3.2-3.2V7.2A3.2 3.2 0 0 0 16.8 4H7.2Zm4.8 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.2-3a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"/></svg></span><span><b>Instagram</b><small>@mohamed.dlc</small></span><i>↗</i></a>
+      </div></section>
+    </main>
+    <footer class="footer wrap"><a class="brand" href="#top"><span class="brand-symbol"><svg viewBox="0 0 40 40"><path d="M8 8h24v24H8z"/><path d="M13 14h8M13 20h14M13 26h7"/><path d="m26 10 4 4-4 4"/></svg></span><span>BYTE<span>CARVE</span><small>FIELD TOOLS / 01</small></span></a><span>Made by <a href="https://www.linkedin.com/in/mohamed--amdouni/" target="_blank" rel="noreferrer">Mohamed Amdouni</a></span><span class="rights">© <span id="year">2026</span> Mohamed Amdouni. All rights reserved.</span></footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
